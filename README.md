@@ -11,7 +11,7 @@
 
 ```javascript
 const Durden = {
-  code: [Javascript, HTML, CSS, c, cpp , some python],
+  code: [Javascript, HTML, CSS, c, cpp , python , PHP],
  challenge: "I am doing the #100DaysOfCode challenge focused on Javascript"
 }
 ```
