@@ -1,23 +1,58 @@
-<h2> Hi, I'm Yousef Elnagar! <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h2>
-<img align='right' src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeDN2Ynd5ajBsbm1sMm52OWs2MjRvdmJpY3NnNTZlNzdnZnNxeWN4cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RDZo7znAdn2u7sAcWH/giphy.gif" width="230">
-<p><em>Software Engineer <img src="https://media.giphy.com/media/fYSnHlufseco8Fh93Z/giphy.gif" width="30">
+<div align="center">
 
-[![Twitter: mrdurdeneg](https://img.shields.io/twitter/follow/mrdurdeneg?style=social)](https://twitter.com/mrdurdeneg)
-[![Linkedin: Yousef Elnagar](https://img.shields.io/badge/-mrdurdeneg-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/yousef-elnagar-3b7a682b5/)](https://www.linkedin.com/in/yousef-elnagar-3b7a682b5/)
-[![GitHub mrdurdeneg](https://img.shields.io/github/followers/mrdurdeneg?label=follow&style=social)](https://github.com/mrdurdeneg)
+# MRDURDENEG
 
+### Yousef Elnagar
+**Red Team Enthusiast · Penetration Testing**
 
-### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A little more about me...  
+<img src="https://img.shields.io/badge/eJPT-CERTIFIED-b91c1c?style=for-the-badge&labelColor=161b22" alt="eJPT certified">
+<img src="https://img.shields.io/badge/CPTS-PREPARING-b91c1c?style=for-the-badge&labelColor=161b22" alt="Preparing for CPTS">
+<img src="https://img.shields.io/badge/Hack_The_Box-MACHINE_PRACTICE-b91c1c?style=for-the-badge&labelColor=161b22" alt="Hack The Box machine practice">
 
-```javascript
-const Durden = {
-  code: [Javascript, HTML, CSS, c, cpp , python , PHP],
-  focus: "Preparing for the HTB Certified Penetration Testing Specialist (CPTS) certification",
-  certification: "eJPT — eLearnSecurity Junior Penetration Tester",
-  practice: "Solving Hack The Box (HTB) machines to build practical penetration testing skills"
-}
-```
+<br><br>
 
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> :)</em>
+[LinkedIn](https://www.linkedin.com/in/yousef-elnagar-3b7a682b5/) · [X / Twitter](https://twitter.com/mrdurdeneg) · [GitHub](https://github.com/mrdurdeneg)
+
+</div>
 
 ---
+
+```console
+┌──(mrdurdeneg㉿profile)-[~]
+└─$ whoami
+Yousef Elnagar
+Red team enthusiast building practical penetration testing skills.
+```
+
+### > Current focus
+
+I'm focusing on **CPTS preparation** and developing my penetration testing methodology through hands-on practice. I solve **Hack The Box machines** to keep learning and sharpen my approach to security challenges.
+
+### > Credentials & training
+
+| Track | Status |
+| :--- | :--- |
+| **eJPT** — Junior Penetration Tester | Certified |
+| **HTB CPTS** — Certified Penetration Testing Specialist | Preparing |
+| **Hack The Box machines** | Ongoing practice |
+
+### > Languages
+
+<p>
+<img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=ef4444" alt="Python">
+<img src="https://img.shields.io/badge/C-161b22?style=flat-square&logo=c&logoColor=ef4444" alt="C">
+<img src="https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&logo=cplusplus&logoColor=ef4444" alt="C++">
+<img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=ef4444" alt="JavaScript">
+<img src="https://img.shields.io/badge/PHP-161b22?style=flat-square&logo=php&logoColor=ef4444" alt="PHP">
+<img src="https://img.shields.io/badge/HTML-161b22?style=flat-square&logo=html5&logoColor=ef4444" alt="HTML">
+</p>
+
+---
+
+<div align="center">
+
+**Learn. Practice. Refine. Repeat.**
+
+Open to connecting with people who enjoy red teaming, penetration testing, and hands-on security learning.
+
+</div>
