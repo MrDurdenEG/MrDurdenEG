@@ -1,38 +1,20 @@
 ![Yousef Elnagar — Penetration Tester](assets/profile-header.svg)
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yousef-elnagar-3b7a682b5/">LinkedIn</a>
-  &nbsp; / &nbsp;
-  <a href="https://twitter.com/mrdurdeneg">X / Twitter</a>
-  &nbsp; / &nbsp;
-  <a href="https://github.com/mrdurdeneg">GitHub</a>
+  <strong>eJPT certified penetration tester · Preparing for HTB CPTS</strong><br>
+  Building practical skills by solving Hack The Box machines.
 </p>
 
 <br>
 
-I'm **Yousef Elnagar**, a **penetration tester** and **eJPT certificate holder**. I'm currently focused on preparing for **HTB CPTS** and solving **Hack The Box machines** to sharpen my practical skills.
+![Credentials and practice: eJPT earned, HTB CPTS preparation, and ongoing Hack The Box machine practice. Languages: Python, C, C++, JavaScript, PHP, and HTML.](assets/profile-overview.svg)
 
 <br>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Certification</h3>
-      <p><strong>eJPT · Earned</strong></p>
-      <p>Junior Penetration Tester</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Current focus</h3>
-      <p><strong>HTB CPTS · Preparing</strong></p>
-      <p>Certified Penetration Testing Specialist</p>
-    </td>
-  </tr>
-</table>
-
-### Hands-on practice
-
-Solving Hack The Box machines and refining my penetration testing methodology through practical challenges.
-
-### Languages
-
-`Python` &nbsp; `C` &nbsp; `C++` &nbsp; `JavaScript` &nbsp; `PHP` &nbsp; `HTML`
+<p align="center">
+  <a href="https://www.linkedin.com/in/yousef-elnagar-3b7a682b5/"><img src="https://img.shields.io/badge/LinkedIn-18242b?style=for-the-badge&amp;logoColor=63d9c1" alt="Connect on LinkedIn"></a>
+  &nbsp;
+  <a href="https://twitter.com/mrdurdeneg"><img src="https://img.shields.io/badge/X_%2F_Twitter-18242b?style=for-the-badge&amp;logo=x&amp;logoColor=63d9c1" alt="Follow on X / Twitter"></a>
+  &nbsp;
+  <a href="https://github.com/mrdurdeneg"><img src="https://img.shields.io/badge/GitHub-18242b?style=for-the-badge&amp;logo=github&amp;logoColor=63d9c1" alt="View GitHub"></a>
+</p>
