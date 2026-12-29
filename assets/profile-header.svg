@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Yousef Elnagar — Penetration Tester</title>
+  <desc id="desc">A minimal charcoal banner with teal accents and an abstract geometric pattern.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0e141b"/>
+      <stop offset="1" stop-color="#18242b"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#63d9c1"/>
+      <stop offset="1" stop-color="#63d9c1" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="bounds"><rect width="1200" height="300" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1200" height="300" fill="url(#background)"/>
+    <g fill="none" stroke="#63d9c1" stroke-width="1">
+      <circle cx="1035" cy="150" r="70" opacity=".22"/>
+      <circle cx="1035" cy="150" r="115" opacity=".14"/>
+      <circle cx="1035" cy="150" r="160" opacity=".09"/>
+      <path d="M825 150h420M1035-50v400" opacity=".12"/>
+      <rect x="1007" y="122" width="56" height="56" rx="8" opacity=".5" transform="rotate(45 1035 150)"/>
+    </g>
+    <circle cx="1035" cy="150" r="4" fill="#63d9c1"/>
+    <text x="62" y="70" fill="#95a5b4" font-family="Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="4">MRDURDENEG</text>
+    <text x="58" y="150" fill="#f2f5f7" font-family="Segoe UI,Arial,sans-serif" font-size="58" font-weight="600" letter-spacing="-1.5">Yousef Elnagar</text>
+    <text x="62" y="198" fill="#63d9c1" font-family="Segoe UI,Arial,sans-serif" font-size="25" letter-spacing=".6">Penetration Tester</text>
+    <rect x="62" y="243" width="430" height="2" fill="url(#accent)"/>
+  </g>
+</svg>
