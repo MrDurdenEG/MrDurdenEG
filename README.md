@@ -12,7 +12,9 @@
 ```javascript
 const Durden = {
   code: [Javascript, HTML, CSS, c, cpp , python , PHP],
- challenge: "I am doing the #100DaysOfCode challenge focused on Javascript"
+  focus: "Preparing for the HTB Certified Penetration Testing Specialist (CPTS) certification",
+  certification: "eJPT — eLearnSecurity Junior Penetration Tester",
+  practice: "Solving Hack The Box (HTB) machines to build practical penetration testing skills"
 }
 ```
 
